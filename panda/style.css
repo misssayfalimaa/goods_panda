@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial,  sans-serif;
+}
+  /* container starts here */
+
+.header{
+width: 90%;
+margin: 20px auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 100px;
+}
+.logo{
+    height: 30px;
+}
+.menuicon{
+    height: 30px;
+    cursor: pointer;
+}
+.container{
+    width: 90%;
+    margin: 20px auto;
+}
+#cont{
+    height: 455px;
+    background: #FEEAE9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+
+.content{
+padding: 0 40px;
+
+}
+.content h1{
+ font-weight: bold;
+ font-size: 56;
+ margin-bottom: 30px;
+}
+.content p{
+    color:#4E4E4E ;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+.btn{
+    padding: 10px 30px;
+    color: white;
+    background:#FF136F ;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#prise{
+    color:#FF136F ;
+    font-weight: lighter;
+    font-size: 40px;
+    text-transform: ;
+}
+
+
+.img{
+    height: 402px;
+    width: 378px;
+}
+
+/* 2nd section */
+
+ .second{
+   
+}
+
+
+
+
+
+
+   /* footer starts here */
+
+
+#footer{
+    height: 455px;
+    background: #FFF2F1;
+    padding: 246px 146px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+}
+h3{
+     margin: 0;
+     font-size: 22px;
+     letter-spacing: 1px;
+     margin-bottom: 9px;
+}
+#fcont p{
+   margin-bottom: 9px;
+}
+
+.feild input{
+    width: 70%;
+    padding: 12px;
+    border: none;
+    font-size: 15px;
+    border-radius: 4px 0 0 4px ;
+}
+.feild button{
+   color: white;
+   background: #FF136F;
+    padding: 12px;
+    border: none;
+    font-size: 15px;
+    border-radius: 4px 0 0 4px ;
+}
